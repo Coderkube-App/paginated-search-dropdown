@@ -1,6 +1,6 @@
 {
   "name": "paginated-search-dropdown",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A highly customizable, paginated async search dropdown for React Native (Expo and Bare).",
   "main": "dist/index.js",
   "module": "dist/index.esm.js",
@@ -10,7 +10,7 @@
     "src"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepare": "npm run build"
   },
   "keywords": [
@@ -31,6 +31,7 @@
   "devDependencies": {
     "@types/react": "^18.0.0",
     "@types/react-native": "^0.73.0",
+    "node-fetch": "^3.3.2",
     "react": "18.2.0",
     "react-native": "0.74.1",
     "typescript": "^5.4.0"
